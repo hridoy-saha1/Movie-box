@@ -1,0 +1,68 @@
+[
+  {
+    "id": 1,
+    "thumbnail": "https://i.ibb.co/WWhPFxxF/91bbcu8-M9-DL.jpg",
+    "name": "Action Addict Box",
+    "category": "Action",
+    "price": "$12.99",
+    "frequency": "Monthly",
+    "description": "Unleash your inner action hero each month with our high-octane Action Addict Box. From explosive blockbusters to martial arts masterpieces, this subscription is curated to keep your adrenaline pumping. Expect thrilling DVDs, digital access codes, and exclusive collectibles that bring the heat.",
+    "features": ["2 Blu-ray DVDs", "Digital Codes", "Exclusive Poster"],
+    "rating": 4.5
+  },
+  {
+    "id": 2,
+    "thumbnail": "https://i.ibb.co/B5wkGrvt/694dd301-5c3b-46c4-99b3-ef5aeabef5fa-rs-768.webp",
+    "name": "Rom-Com Romance Box",
+    "category": "Romance",
+    "price": "$10.99",
+    "frequency": "Monthly",
+    "description": "Set the perfect mood for a date night or cozy solo binge with the Rom-Com Romance Box. Dive into charming love stories, hilarious romantic misadventures, and heartwarming endings. Complete with themed goodies, it's your monthly delivery of feel-good emotions and popcorn-worthy moments.",
+    "features": ["2 DVDs", "Love Story Collectible", "Free Popcorn Voucher"],
+    "rating": 4.2
+  },
+  {
+    "id": 3,
+    "thumbnail": "https://i.ibb.co/3934hDYN/small-horror-haul-v0-u5gfstopnjqc1.webp",
+    "name": "Horror Haul Box",
+    "category": "Horror",
+    "price": "$13.99",
+    "frequency": "Monthly",
+    "description": "Crave fear? The Horror Haul Box delivers spine-chilling suspense, classic slashers, and haunting new releases every month. From cult favorites to the latest scares, this box is built for horror lovers who live for the thrill of the unknown. Each delivery includes terrifying extras to set the mood.",
+    "features": ["3 Horror DVDs", "Mini Flashlight", "Spooky Sticker Pack"],
+    "rating": 4.7
+  },
+  {
+    "id": 4,
+    "thumbnail": "https://i.ibb.co/N6JPGQhX/Family-Favorites-10-Movie-Collection-Box-Set-DVD-7591fd52-be06-4413-8801-775aac5b5fcc-68b8092c7b649a.webp",
+    "name": "Kids & Family Box",
+    "category": "Family",
+    "price": "$9.99",
+    "frequency": "Monthly",
+    "description": "Turn every weekend into a fun-filled movie night with the Kids & Family Box. Packed with animated adventures, family classics, and bonus activities, this subscription keeps all ages entertained. Perfect for bonding, learning, and lots of laughter—delivered right to your door.",
+    "features": ["2 DVDs", "Activity Booklet", "Stickers"],
+    "rating": 4.3
+  },
+  {
+    "id": 5,
+    "thumbnail": "https://i.ibb.co/tpbyT7hY/089859890529.webp",
+    "name": "Sci-Fi Galaxy Box",
+    "category": "Science Fiction",
+    "price": "$14.99",
+    "frequency": "Monthly",
+    "description": "Escape reality and journey through galaxies far, far away with the Sci-Fi Galaxy Box. Curated for fans of interstellar stories, futuristic tech, and alien encounters, each box brings mind-bending classics and cosmic adventures that challenge your imagination and expand your universe.",
+    "features": ["3 Sci-Fi DVDs", "Space Poster", "Digital Wallpapers"],
+    "rating": 4.8
+  },
+  {
+    "id": 6,
+    "thumbnail": "https://i.ibb.co/fdqp4Jqm/51-SFZQGSPSL-AC-UF894-1000-QL80.jpg",
+    "name": "Timeless Classics Box",
+    "category": "Classics",
+    "price": "$11.99",
+    "frequency": "Monthly",
+    "description": "Rediscover the elegance of cinema’s golden age with the Timeless Classics Box. From iconic black-and-white masterpieces to enduring legends of Hollywood, each box is a nostalgic trip back in time. Perfect for film buffs, history lovers, and anyone who appreciates storytelling at its finest.",
+    "features": ["2 Classic DVDs", "Movie Trivia Cards", "Collectible Bookmark"],
+    "rating": 4.6
+  }
+]
